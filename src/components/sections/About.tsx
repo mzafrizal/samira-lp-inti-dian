@@ -8,7 +8,7 @@ const features = [
     icon: Shield,
     title: "Berizin Resmi",
     description:
-      "Terdaftar resmi di Kementerian Agama RI dengan izin operasional lengkap.",
+      "Terdaftar resmi di Kementerian Agama RI. PPIU 16092100475620005 / PIHK 160922100475620002 ",
   },
   {
     icon: Award,

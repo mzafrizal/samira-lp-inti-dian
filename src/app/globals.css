@@ -146,9 +146,14 @@
   background: #64748b;
 }
 
-/* Smooth scroll */
+/* Smooth scroll & prevent horizontal overflow */
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
 }
 
 /* Focus styles */

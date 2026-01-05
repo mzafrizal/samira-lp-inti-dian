@@ -53,7 +53,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
             <Image
-              src="/logo-navbar.svg"
+              src="/logo.png"
               alt="Logo"
               width={50}
               height={50}
@@ -101,7 +101,7 @@ export default function Navbar() {
               <SheetHeader className="p-6 pb-4 border-b">
                 <SheetTitle className="flex items-center gap-2">
                   <Image
-                    src="/logo-navbar.svg"
+                    src="/logo.png"
                     alt="Logo"
                     width={32}
                     height={32}

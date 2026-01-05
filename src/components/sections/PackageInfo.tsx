@@ -32,10 +32,10 @@ const included = [
 ];
 
 const notIncluded = [
-  "Biaya pembuatan Paspor Rp 1.000.000,-",
+  "Biaya pembuatan Paspor",
   "Handling & perlengkapan umroh Rp 1.500.000,-",
   "Tiket Pesawat domestik ke Jakarta PP (jika diperlukan)",
-  "Biaya Vaksin Meningitis Rp 400.000,-",
+  "Biaya Vaksin Meningitis",
   "Kelebihan bagasi sesuai ketentuan penerbangan",
   "Tour/makan/minum tambahan diluar program",
   "Telepon, Pay TV, Mini Bar dan fasilitas layanan pribadi di Hotel",

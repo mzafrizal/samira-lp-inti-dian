@@ -121,6 +121,7 @@ export default function Hero() {
                   alt="Samira Travel Yogyakarta"
                   width={400}
                   height={400}
+                  priority
                   className="object-cover w-full h-full"
                 />
               </div>

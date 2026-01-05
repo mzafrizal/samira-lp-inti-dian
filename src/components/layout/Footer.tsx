@@ -27,7 +27,7 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-4">
               <Image
-                src="/logo-navbar.svg"
+                src="/logo.png"
                 alt="Logo Samira Travel"
                 width={40}
                 height={40}
@@ -107,16 +107,16 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* <Separator className="my-2 bg-slate-800" /> */}
+        <Separator className="my-4 bg-slate-800" />
 
-        {/* <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} Samira Travel Yogyakarta. Hak Cipta Dilindungi.
+            © {new Date().getFullYear()} Samira Travel Yogyakarta.
           </p>
           <p className="text-slate-500 text-sm">
-            Izin Resmi Kemenag RI No. D/XXX/2024
+            Izin Resmi Kemenag RI PPIU 16092100475620005 / PIHK 160922100475620002 
           </p>
-        </div> */}
+        </div>
       </div>
     </footer>
   );

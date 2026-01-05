@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://samira-travel-yogyakarta.com"),
   title: "Samira Travel Yogyakarta - Biro Perjalanan Umroh Terpercaya",
   description:
-    "Wujudkan impian umroh Anda bersama Samira Travel Yogyakarta. Biro perjalanan umroh terpercaya dengan pengalaman 10+ tahun, berizin resmi Kemenag RI. Paket umroh mulai 25 juta dengan fasilitas lengkap.",
+    "Wujudkan impian umroh Anda bersama Samira Travel Yogyakarta. Biro perjalanan umroh terpercaya dengan pengalaman 10+ tahun, berizin resmi Kemenag RI. Paket umroh dengan fasilitas lengkap.",
   keywords: [
     "umroh",
     "paket umroh",
@@ -77,6 +77,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+      </head>
       <body
         className={`${plusJakarta.variable} ${inter.variable} font-sans antialiased`}
       >
